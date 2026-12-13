@@ -1,6 +1,6 @@
 # Smart Wallpaper Manager
 
-I use Smart Wallpaper Manager to review images, organize them by tag and choose what goes on each Windows display. The library stays on my PC. Tagging by hand works without a model.
+Use Smart Wallpaper Manager to review images, organize them by tag and choose what goes on each Windows display. The library stays on your PC. Tagging by hand works without a model.
 
 ![Gallery with Amber Pass approved and five landscapes pending review](docs/screenshots/gallery.jpg)
 
