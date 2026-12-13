@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  /* Background and surfaces */
+  --color-background: #0c0e16;
+  --color-surface: #11131b;
+  --color-surface-dim: #11131b;
+  --color-surface-container-lowest: #0c0e16;
+  --color-surface-container-low: #191b24;
+  --color-surface-container: #1d1f28;
+  --color-surface-container-high: #282a32;
+  --color-surface-container-highest: #32343e;
+  --color-surface-variant: #32343e;
+  --color-surface-bright: #373942;
+
+  --color-primary: #b4c5ff;
+  --color-primary-fixed: #dbe1ff;
+  --color-primary-fixed-dim: #b4c5ff;
+  --color-primary-container: #135bec;
+  --color-on-primary: #00297a;
+  --color-on-primary-container: #e2e6ff;
+  --color-inverse-primary: #0052de;
+
+  --color-secondary: #c1c6d5;
+  --color-secondary-container: #414753;
+  --color-on-secondary-container: #afb5c3;
+
+  --color-tertiary: #ffb59b;
+  --color-tertiary-container: #b93d00;
+  --color-on-tertiary-container: #ffe1d7;
+
+  --color-on-surface: #e1e1ee;
+  --color-on-surface-variant: #c3c5d8;
+  --color-outline: #8d90a1;
+  --color-outline-variant: #1e293b;
+
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+
+  --color-transparent: transparent;
+
+  --font-sans: "Space Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0c0e16;
+  color: #e1e1ee;
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-block;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  user-select: none;
+}
+
+/* Match thin scrollbars on WebKit. */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+/* Share colors between scrollbar-color and the WebKit pseudo-elements. */
+@utility scrollbar-thumb-* {
+  --tw-scrollbar-thumb: --value(--color-*);
+  scrollbar-color: var(--tw-scrollbar-thumb)
+    var(--tw-scrollbar-track, transparent);
+
+  &::-webkit-scrollbar-thumb {
+    background-color: var(--tw-scrollbar-thumb);
+    border-radius: 2px;
+  }
+}
+
+@utility scrollbar-track-* {
+  --tw-scrollbar-track: --value(--color-*);
+  scrollbar-color: var(--tw-scrollbar-thumb, auto) var(--tw-scrollbar-track);
+
+  &::-webkit-scrollbar-track {
+    background-color: var(--tw-scrollbar-track);
+  }
+}

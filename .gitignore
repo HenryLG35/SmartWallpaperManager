@@ -1,0 +1,55 @@
+# Dependencies and build output
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Local tools and logs
+*.log
+*.local
+.vscode/
+.idea/
+.DS_Store
+
+# Local library, SQLite sidecars and cached media
+app.swm.publicpreview/
+*.db
+*.db-*
+*.db3
+*.db3-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+vault/
+.thumbnails/
+.temp_keyframes/
+.rules.json
+swm_active*.*
+swm_preview_active*.*
+swm_infer_*.*
+swm_frame_*.jpg
+swm_thumbnail_*.jpg
+swm_write_*.tmp
+
+# Local models and label vocabulary
+ai_models/
+*.onnx
+*.onnx.data
+*.safetensors
+selected_tags.csv
+
+# Credentials, vault keys and signing certificates
+.env*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local backups. Keep release archives and test fixtures visible.
+*.bak
+/backup/
+/backups/
+/*backup*.zip
+/*backup*.7z
